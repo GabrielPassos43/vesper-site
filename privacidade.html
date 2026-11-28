@@ -162,6 +162,17 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <li>O servidor é da <strong>Supabase, Inc.</strong>, que guarda os dados em nome do responsável pelo app, numa região de nuvem em <strong>São Paulo (Brasil)</strong>. Como em qualquer serviço on-line, ela também registra o endereço IP e dados técnicos das conexões, para segurança e para evitar abuso.</li>
 </ul>
 
+<h3 id="guia">Guia de IA (opcional, 18+): Anthropic e Supabase</h3>
+<p>O guia é uma conversa com uma inteligência artificial (Claude, da <strong>Anthropic</strong>) sobre o seu dia. Ele só funciona depois que você lê e aceita a tela de permissão dentro do app, e é só para quem tem <strong>18 anos ou mais</strong>. Se você não usar o guia, nada desta parte acontece. Se usar:</p>
+<ul>
+<li>Vão para a Anthropic, a cada pergunta: <strong>a sua pergunta e as mensagens anteriores da conversa</strong>, seu <strong>primeiro nome</strong>, seu <strong>signo e o seu mapa em signos</strong> (por exemplo, "Lua em Câncer"), os <strong>temas</strong> que você escolheu, o <strong>céu do dia</strong>, a sua <strong>leitura, a frase e a carta do dia</strong> e a jornada em andamento. Só se você ligar a <strong>memória</strong>: as intenções e gratidões dos seus últimos 7 momentos do dia, com as notas que você escreveu.</li>
+<li><strong>Não vão:</strong> data, hora ou cidade de nascimento, a sua localização ou qualquer contato.</li>
+<li>O pedido passa por uma função no servidor da <strong>Supabase</strong> (seção acima), com uma conta anônima (sem e-mail e sem senha), que confere o limite diário de mensagens e repassa a conversa à Anthropic. <strong>A conversa não é gravada no servidor</strong>: fica só no seu aparelho, e você pode apagá-la no próprio guia. No servidor ficam só a contagem de mensagens do dia e, se você denunciar uma resposta, a resposta denunciada, a pergunta e o motivo, para revisão.</li>
+<li>A Anthropic trata esses dados para gerar a resposta, em nome do responsável pelo app. Pelos termos comerciais da Anthropic, os dados da API <strong>não são usados para treinar os modelos</strong> e podem ficar guardados por um período curto para segurança e prevenção de abuso. Veja a <a href="https://www.anthropic.com/legal/privacy" rel="noopener">política da Anthropic</a>.</li>
+<li>Evite contar no guia dados de saúde, de crença religiosa ou de outras pessoas se não quiser compartilhá-los. O guia é entretenimento e autoconhecimento, não substitui profissionais, e em situações de crise indica o CVV (188).</li>
+</ul>
+<p>Para desligar o guia e apagar a conversa e a permissão, use o menu do próprio guia. “Apagar meus dados” também exclui a conta anônima do servidor.</p>
+
 <h3>Anúncios: Google AdMob</h3>
 <p>A versão grátis mostra anúncios do Google AdMob, incluindo anúncios premiados que você escolhe assistir. O SDK do Google pode coletar:</p>
 <ul>
@@ -192,7 +203,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <ul>
 <li>Não vende seus dados.</li>
 <li>Não usa ferramentas de estatística ou de rastreamento além do SDK de anúncios descrito acima.</li>
-<li>Não envia para nenhum servidor seu nascimento, suas afinidades, suas notas nem sua localização. Na comunidade, vai só o que está listado acima.</li>
+<li>Não envia para nenhum servidor seu nascimento, suas afinidades nem sua localização. Na comunidade e no guia, vai só o que está listado acima (as notas do momento do dia só vão para o guia se você ligar a memória).</li>
 </ul>
 
 <h2 id="bases">3. Finalidades e bases legais</h2>
@@ -204,6 +215,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <tr><td>Mostrar anúncios não personalizados, medir anúncios e evitar fraude</td><td>IP, dados do aparelho, interações com anúncios</td><td>Interesse legítimo em manter o app grátis (art. 6.º, n.º 1, f); consentimento onde a lei o exige para acessar o aparelho</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
 <tr><td>Fazer a comunidade funcionar (perfil, publicações, amizades, notificações)</td><td>Dados da comunidade (seção 2)</td><td>Execução de contrato, ao aceitar as regras da comunidade (art. 6.º, n.º 1, b)</td><td>Execução de contrato (art. 7º, V)</td></tr>
 <tr><td>Moderar a comunidade, proteger menores e evitar abuso</td><td>Denúncias, conteúdo denunciado, IP e dados técnicos</td><td>Interesse legítimo em manter a comunidade segura (art. 6.º, n.º 1, f)</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+<tr><td>Responder no guia de IA e limitar o uso diário</td><td>Pergunta, conversa e contexto do dia (seção 2), conta anônima, contagem diária</td><td>Consentimento (art. 6.º, n.º 1, a) e, para dados de categorias especiais que você decida contar, consentimento explícito (art. 9.º, n.º 2, a)</td><td>Consentimento (art. 7º, I, e art. 11, I)</td></tr>
+<tr><td>Revisar respostas do guia denunciadas</td><td>Resposta, pergunta e motivo da denúncia</td><td>Interesse legítimo em manter o guia seguro (art. 6.º, n.º 1, f)</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
 <tr><td>Vender e validar a assinatura ou compras, restaurar compras</td><td>Dados da compra, ID anônimo</td><td>Execução de contrato (art. 6.º, n.º 1, b)</td><td>Execução de contrato (art. 7º, V)</td></tr>
 <tr><td>Cumprir obrigações fiscais e contábeis</td><td>Relatórios de vendas das lojas</td><td>Obrigação legal (art. 6.º, n.º 1, c)</td><td>Obrigação legal (art. 7º, II)</td></tr>
 <tr><td>Responder ao seu contato e aos pedidos de direitos</td><td>Seu e-mail e o que você escrever</td><td>Interesse legítimo (art. 6.º, n.º 1, f) e obrigação legal (art. 6.º, n.º 1, c)</td><td>Legítimo interesse (art. 7º, IX) e obrigação legal (art. 7º, II)</td></tr>
@@ -218,6 +231,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <li><strong>Apple</strong> (Apple Distribution International Ltd. e Apple Inc.): pagamentos na App Store e a permissão de rastreamento no iPhone, como responsável independente. Veja a <a href="https://www.apple.com/br/legal/privacy/" rel="noopener">Política de Privacidade da Apple</a>.</li>
 <li><strong>Supabase, Inc.</strong> (EUA), com dados guardados em São Paulo: servidor da comunidade, em nome do responsável pelo app. Veja a <a href="https://supabase.com/privacy" rel="noopener">política da Supabase</a>.</li>
 <li>As <strong>outras pessoas da comunidade</strong> veem o que você publica, conforme a visibilidade que você escolher.</li>
+<li><strong>Anthropic, PBC</strong> (EUA): gera as respostas do guia de IA, em nome do responsável pelo app, só para quem usa o guia. Veja a <a href="https://www.anthropic.com/legal/privacy" rel="noopener">política da Anthropic</a>.</li>
 <li><strong>RevenueCat, Inc.</strong> (EUA): gestão das compras, em nome do responsável pelo app. Veja a <a href="https://www.revenuecat.com/privacy/" rel="noopener">política da RevenueCat</a>.</li>
 <li><strong>Expo</strong> (650 Industries, Inc., EUA) e Cloudflare: hospedagem deste site e da versão web. Veja a <a href="https://expo.dev/privacy" rel="noopener">política da Expo</a>.</li>
 <li><strong>Stripe</strong> (Stripe Payments Europe, Ltd., Irlanda) e <strong>RevenueCat, Inc.</strong> (EUA): pagamento e gestão da assinatura feita no site. Veja a <a href="https://stripe.com/br/privacy" rel="noopener">política da Stripe</a>.</li>
@@ -229,6 +243,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <h2 id="retencao">5. Retenção e exclusão</h2>
 <ul>
 <li><strong>Dados no aparelho:</strong> ficam até você apagar. Use Perfil &gt; <strong>Apagar meus dados</strong>, que apaga perfil, data e local de nascimento, histórico de afinidade, ritual, jornadas, sequências, localização, preferências, registro de uso local e a situação das compras guardada no aparelho; também cancela os lembretes agendados. Desinstalar o app também apaga tudo. Na versão web, limpe os dados do site no navegador. Não existe cópia em outro lugar, então não dá para recuperar depois.</li>
+<li><strong>Guia de IA:</strong> a conversa fica só no aparelho até você apagar. No servidor, a contagem diária de mensagens é apagada depois de 60 dias e as denúncias ficam até a revisão. A conta anônima é excluída por “Apagar meus dados”.</li>
 <li><strong>Comunidade:</strong> fica enquanto você estiver nela. Você pode apagar uma publicação ou um comentário quando quiser. Em Perfil &gt; Comunidade &gt; Privacidade e conta, <strong>Sair e apagar</strong> apaga a conta da comunidade no servidor, com perfil, publicações, comentários, reações, amizades e notificações; “Apagar meus dados” também faz isso.</li>
 <li><strong>Google (anúncios) e Apple/Google (pagamentos):</strong> guardam os dados pelos prazos das suas próprias políticas. Você pode apagar ou redefinir o ID de publicidade e pedir a exclusão direto a eles (veja o <a href="suporte.html#excluir-dados">passo a passo</a>).</li>
 <li><strong>RevenueCat:</strong> os dados da compra ficam enquanto forem necessários para manter a assinatura e restaurar compras. Você pode pedir a exclusão pelo e-mail de contato; o pedido é repassado à RevenueCat.</li>
@@ -247,7 +262,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <p>Você também pode reclamar à autoridade de proteção de dados: em Portugal, a <a href="https://www.cnpd.pt/" rel="noopener">CNPD</a> (Comissão Nacional de Proteção de Dados); no Brasil, a <a href="https://www.gov.br/anpd/pt-br" rel="noopener">ANPD</a> (Autoridade Nacional de Proteção de Dados); ou a autoridade do país da União Europeia onde você mora.</p>
 
 <h2 id="idade">7. Crianças e idade mínima</h2>
-<p>O Vésper <strong>não é direcionado a crianças</strong> e é destinado a pessoas com <strong>13 anos ou mais</strong>. A comunidade é só para quem tem <strong>16 anos ou mais</strong>, e perfis de 16 e 17 anos ficam sempre visíveis só para amigos. O app não coleta dados de propósito de menores dessa idade. Se você é mãe, pai ou responsável e acha que uma criança usou o app, use Perfil &gt; <strong>Apagar meus dados</strong> no aparelho e escreva para o e-mail de contato se precisar de ajuda com dados de terceiros.</p>
+<p>O Vésper <strong>não é direcionado a crianças</strong> e é destinado a pessoas com <strong>13 anos ou mais</strong>. A comunidade é só para quem tem <strong>16 anos ou mais</strong>, e perfis de 16 e 17 anos ficam sempre visíveis só para amigos. O guia de IA é só para quem tem <strong>18 anos ou mais</strong>. O app não coleta dados de propósito de menores dessa idade. Se você é mãe, pai ou responsável e acha que uma criança usou o app, use Perfil &gt; <strong>Apagar meus dados</strong> no aparelho e escreva para o e-mail de contato se precisar de ajuda com dados de terceiros.</p>
 
 <h2 id="mudancas">8. Mudanças nesta política</h2>
 <p>Se o app mudar o que faz com os dados (por exemplo, se a comunidade passar a pedir e-mail ou a mandar notificações push), esta página será atualizada antes, e a data abaixo muda. Mudanças importantes também serão avisadas no app.</p>
